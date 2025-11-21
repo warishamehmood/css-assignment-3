@@ -1,0 +1,62 @@
+h2{
+  color: brown;
+}
+/* HEX */
+.box-1 {
+    background-color: #ff6f61;
+}
+
+/* RGB */
+.box-2 {
+    background-color: rgb(120, 101, 175);
+}
+
+/* HSL */
+.box-3 {
+    background-color: hsl(84, 39%, 49%);
+}
+
+/* HEX */
+.box-4 {
+    background-color: #f7cac9;
+}
+
+/* RGB */
+.box-5 {
+    background-color: rgb(119, 137, 168);
+}
+
+/* HSL */
+.box-6 {
+    background-color: hsl(343, 28%, 42%);
+}
+
+/* HEX */
+.box-7 {
+    background-color: #b565c0;
+}
+
+/* RGB */
+.box-8 {
+    background-color: rgb(0, 152, 121);
+}
+
+/* HSL */
+.box-9 {
+    background-color: hsl(9, 100%, 50%);
+}
+
+/* HEX */
+.box-10 {
+    background-color: #00bcd4;
+}
+
+/* RGB */
+.box-11 {
+    background-color: rgb(219, 180, 72);
+}
+
+/* HSL */
+.box-12 {
+    background-color: hsl(244, 44%, 55%);
+}
